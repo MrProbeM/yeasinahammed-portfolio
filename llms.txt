@@ -1,0 +1,32 @@
+# yeasinahammed.com
+
+> Personal portfolio of Yeasin Ahammed, Product Manager in Dhaka, Bangladesh. He has 7 years in product management and business analysis, working on payments, wallets, QR, credit, settlement, marketplace and logistics products. He is a Product Manager at Truck Lagbe (March 2024 to present). Before that he was a Product Manager at Apon Bazaar (February 2023 to March 2024) and at Tally Khata (October 2021 to September 2022). He also teaches product management at Skill Jobs, mentoring more than 500 students, and speaks at Product Peers BD.
+
+Contact: pm@yeasinahammed.com
+LinkedIn: https://www.linkedin.com/in/yeasin-ahammed
+
+## Key pages
+
+- [Home](https://yeasinahammed.com/): Portfolio, experience, impact numbers and field work.
+- [Product Management Consulting](https://yeasinahammed.com/consulting/): Product audits, 0-to-1 wallet and payment builds, fintech, marketplace, ride sharing and moving consulting, and PM mentorship in Bangladesh. Contact for rates.
+- [About](https://yeasinahammed.com/about/): About Yeasin Ahammed.
+- [Contact](https://yeasinahammed.com/contact/): Contact details.
+- [Terms](https://yeasinahammed.com/terms/): Terms for using this site.
+
+## Work
+
+- [Merchant Pulse](https://yeasinahammed.com/merchant-pulse/): Clickable prototype of a survey builder for merchant financing, built for a Product Manager take-home assignment.
+- [Merchant Pulse one-page note](https://yeasinahammed.com/merchant-pulse/note/): The assignment note as a PDF view and download.
+
+## Insights
+
+- [Insights](https://yeasinahammed.com/insights/): Short articles by Yeasin on product management, payments and credit.
+- [Credit scoring for undocumented workers](https://yeasinahammed.com/insights/credit-scoring-undocumented-workers/): How a credit scoring model built with partner banks cut loan processing time by 67 percent for undocumented workers.
+- [What a fintech product manager actually does in Bangladesh](https://yeasinahammed.com/insights/fintech-product-manager-bangladesh/): What a fintech product manager actually does in Bangladesh.
+- [What a payments product manager does in Bangladesh](https://yeasinahammed.com/insights/payments-product-manager-bangladesh/): What a payments product manager does in Bangladesh, from wallets and Bangla QR to settlement, fees and failed payments.
+
+## Other resources
+
+- [Sitemap](https://yeasinahammed.com/sitemap.xml): Sitemap of all pages.
+- [Markdown homepage](https://yeasinahammed.com/index.md): Markdown version of the homepage.
+- [Robots rules](https://yeasinahammed.com/robots.txt): Robots rules for this site.

@@ -1,0 +1,17 @@
+# Serve Markdown to agents that ask for it, and advertise llms.txt / Markdown.
+# Every rule is guarded so a missing Apache module can never break the site.
+# Normal visitors are unaffected: browsers never send Accept: text/markdown.
+
+<IfModule mod_mime.c>
+  AddType text/markdown .md
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_ACCEPT} text/markdown
+  RewriteRule ^(index\.html)?$ /index.md [L,T=text/markdown]
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header set Link "</llms.txt>; rel=alternate; type=text/plain, </index.md>; rel=alternate; type=text/markdown"
+</IfModule>
