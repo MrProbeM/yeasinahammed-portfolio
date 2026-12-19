@@ -13,6 +13,10 @@ I am a Product Manager in Dhaka, Bangladesh, working across fintech and logistic
   - What a fintech product manager actually does in Bangladesh
   - What a payments product manager does in Bangladesh
   - What makes the best product manager in Bangladesh
+  - The AI product manager journey
+  - How to become a product manager in Bangladesh
+  - Product manager freelance side income
+  - 100 tech terms every product manager should know (glossary)
 - **About / Contact / Terms** (`about/`, `contact/`, `terms/`): the contact form saves messages to a Firebase Firestore backend with create-only, validated rules and no public read
 - **Agent-ready layer**: `llms.txt`, a Markdown homepage (`index.md`), Organization/WebSite structured data, and an MCP server card (`.well-known/mcp/server-card.json`), so AI agents can read the site as cleanly as people can
 - **Analytics**: Google Analytics 4 on the public pages
@@ -30,11 +34,12 @@ I am a Product Manager in Dhaka, Bangladesh, working across fintech and logistic
 | --- | --- |
 | `index.html` | Homepage |
 | `consulting/index.html` | Consulting page |
-| `insights/` | Insights index and four articles |
+| `insights/` | Insights index and eight articles |
 | `about/`, `contact/`, `terms/` | Supporting pages |
 | `llms.txt`, `index.md` | Agent-readable site summary and Markdown homepage |
 | `.well-known/mcp/server-card.json` | MCP server card |
 | `.htaccess` | Server rules for Markdown serving and Link headers |
+| `sitemap.xml`, `robots.txt` | Search-engine sitemap and crawl rules |
 
 ---
 
