@@ -27,97 +27,182 @@
 <meta name="twitter:description" content="The AI product manager journey in five stages: skills to learn, resources worth your time, and how to build AI products. Start your roadmap here." />
 <meta name="twitter:image" content="https://yeasinahammed.com/assets/yeasin-ahammed.jpg" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"The AI product manager journey: skills, stages and resources","description":"The AI product manager journey in five stages: skills to learn, resources worth your time, and how to build AI products. Start your roadmap here.","author":{"@type":"Person","name":"Yeasin Ahammed","url":"https://yeasinahammed.com/"},"datePublished":"2026-12-15","mainEntityOfPage":{"@type":"WebPage","@id":"https://yeasinahammed.com/insights/ai-product-manager-journey/"},"dateModified":"2026-12-18","image":"https://yeasinahammed.com/assets/yeasin-ahammed.jpg","keywords":"AI product manager, how to become an AI product manager, AI PM roadmap, AI product management skills, building with LLMs, AI evaluation, Bangla AI products, AI PM resources"}
+{"@context":"https://schema.org","@type":"Article","headline":"The AI product manager journey: skills, stages and resources","description":"The AI product manager journey in five stages: skills to learn, resources worth your time, and how to build AI products. Start your roadmap here.","author":{"@type":"Person","@id":"https://yeasinahammed.com/#yeasin-ahammed","name":"Yeasin Ahammed","url":"https://yeasinahammed.com/"},"datePublished":"2026-12-15","mainEntityOfPage":{"@type":"WebPage","@id":"https://yeasinahammed.com/insights/ai-product-manager-journey/"},"dateModified":"2026-12-19","image":"https://yeasinahammed.com/assets/yeasin-ahammed.jpg","keywords":"AI product manager, how to become an AI product manager, AI PM roadmap, AI product management skills, building with LLMs, AI evaluation, Bangla AI products, AI PM resources"}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
 <style>
-body { font-family: 'DM Sans', -apple-system, 'Segoe UI', Roboto, sans-serif; background: #FDFBF6; color: #1a1a1a; margin: 0; line-height: 1.7; }
-header { max-width: 760px; margin: 0 auto; padding: 24px 20px 0; display: flex; justify-content: space-between; align-items: baseline; }
-header a.brand { font-family: 'DM Serif Display', serif; font-size: 22px; color: #1a1a1a; text-decoration: none; }
-header nav a { color: #E30613; text-decoration: none; font-weight: 600; font-size: 15px; }
-main { max-width: 760px; margin: 0 auto; padding: 16px 20px 48px; }
-h1 { font-family: 'DM Serif Display', serif; font-size: 38px; line-height: 1.25; margin-bottom: 8px; }
-h2 { font-family: 'DM Serif Display', serif; font-size: 26px; line-height: 1.3; margin: 40px 0 8px; }
-.meta { color: #666; font-size: 14px; }
-.back { display: inline-block; margin-bottom: 8px; font-weight: 600; text-decoration: none; }
-a { color: #E30613; }
-footer { max-width: 760px; margin: 0 auto; padding: 24px 20px 40px; border-top: 1px solid #e5e0d5; font-size: 14px; color: #555; }
-footer a { color: #E30613; text-decoration: none; }
+:root{--bg:#FDFBF6;--surface:#FFFFFF;--ink:#0E213F;--body:#24344D;--muted:#5B6B82;--accent:#0E7C6B;--accent-dark:#0A5F52;--gold:#C49A3C;--line:#E7DFCE;--chip:#EAF4F1;--shadow:0 10px 30px rgba(14,33,63,.08)}
+@media (prefers-color-scheme:dark){:root{--bg:#0B1526;--surface:#12203A;--ink:#F2EFE6;--body:#D7DEE9;--muted:#A9B6C9;--accent:#3EC6AE;--accent-dark:#7ADBC8;--gold:#D9B45C;--line:#263858;--chip:#17352F;--shadow:0 10px 30px rgba(0,0,0,.35)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--body);font-family:'DM Sans',-apple-system,'Segoe UI',Roboto,sans-serif;font-size:17.5px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-dark)}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:0;background:var(--ink);color:var(--bg);padding:12px 18px;z-index:50;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px}
+.brand{font-family:'DM Serif Display',serif;font-size:23px;color:var(--ink);text-decoration:none}
+nav.main{display:flex;flex-wrap:wrap;gap:4px}
+nav.main a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15.5px;padding:12px;min-height:44px;display:inline-flex;align-items:center;border-radius:8px}
+nav.main a:hover{color:var(--accent-dark);background:var(--chip)}
+nav.main a[aria-current]{color:var(--accent-dark);box-shadow:inset 0 -3px 0 var(--gold)}
+footer.site{border-top:1px solid var(--line);margin-top:64px;padding:32px 0 44px;font-size:15px;color:var(--muted)}
+footer.site a{font-weight:600}
+h1,h2,h3{font-family:'DM Serif Display',serif;color:var(--ink);line-height:1.18;text-wrap:balance;font-weight:400}
+#progress{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--accent),var(--gold));z-index:60}
+.column{max-width:690px;margin:0 auto;padding:28px 20px 8px}
+.back{display:inline-flex;min-height:44px;align-items:center;font-weight:700;text-decoration:none}
+.column h1{font-size:clamp(30px,6vw,40px);margin:10px 0 16px}
+.byline{color:var(--muted);font-size:15.5px;border-bottom:1px solid var(--line);padding-bottom:22px;margin:0 0 28px}
+.byline a{font-weight:700}
+article h2,.column h2{font-size:clamp(24px,4.5vw,30px);margin:44px 0 14px;scroll-margin-top:24px}
+article h3,.column h3{font-size:21px;margin:30px 0 10px;scroll-margin-top:24px}
+article p,article li,.column p,.column li{text-wrap:pretty}
+article a,.column a{text-decoration:underline;text-underline-offset:3px}
+.toc{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 24px;margin:30px 0}
+.toc h2{font-family:'DM Sans',sans-serif;font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-dark);margin:0 0 10px}
+.toc ol{margin:0;padding-left:22px}.toc li{margin:4px 0}.toc a{display:inline-block;padding:5px 0;color:var(--ink);text-decoration:none;font-weight:600}.toc a:hover{color:var(--accent-dark);text-decoration:underline}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;margin:24px 0;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:520px;font-variant-numeric:tabular-nums;font-size:16px}
+th,td{text-align:left;padding:13px 16px;border-bottom:1px solid var(--line)}th{background:var(--chip);color:var(--ink)}
+tr:last-child td{border-bottom:0}
+.share{display:flex;flex-wrap:wrap;gap:10px;align-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0;margin:44px 0}
+.share strong{color:var(--ink);margin-right:4px}
+.share a,.share button{min-height:44px;display:inline-flex;align-items:center;padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:600 15px 'DM Sans',sans-serif;text-decoration:none;cursor:pointer}
+.share a:hover,.share button:hover{border-color:var(--accent);color:var(--accent-dark)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:14px;color:var(--muted);margin:0;font-variant-numeric:tabular-nums}
+.chip{background:var(--chip);color:var(--accent-dark);font-weight:700;padding:4px 11px;border-radius:999px;font-size:13px}
+.related{display:grid;gap:16px;margin:18px 0 8px}@media(min-width:640px){.related{grid-template-columns:1fr 1fr}}
+.rcard{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
+.rcard h3{margin:8px 0;font-size:21px}.rcard h3 a{color:var(--ink);text-decoration:none}.rcard h3 a::after{content:"";position:absolute;inset:0;border-radius:16px}
+.rcard p{margin:0;font-size:15.5px;color:var(--muted)}
+.cta{background:#0E213F;color:#FDFBF6;border-radius:18px;padding:28px;margin:36px 0}
+.cta h2{color:inherit;margin-top:0}.cta a{color:inherit;font-weight:700}
+#top{position:fixed;right:18px;bottom:18px;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:20px;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .2s}
+#top.show{opacity:1;pointer-events:auto}
+.hero{padding:52px 0 8px;max-width:760px}.hero h1{font-size:clamp(38px,7vw,56px);margin:0 0 14px}
+.hero p{font-size:19px;color:var(--muted);margin:0;text-wrap:pretty}
+.grid{display:grid;grid-template-columns:1fr;gap:20px;padding:36px 0 8px}
+@media(min-width:760px){.grid{grid-template-columns:1fr 1fr}.card:first-child{grid-column:1/-1}}
+.card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px;transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.card h2{font-size:clamp(23px,3.4vw,29px);margin:10px 0}.card:first-child h2{font-size:clamp(28px,4.5vw,38px)}
+.card h2 a{color:var(--ink);text-decoration:none}.card:hover h2 a{color:var(--accent-dark)}
+.stretched::after{content:"";position:absolute;inset:0;border-radius:18px}
+.summary{margin:0;color:var(--body)}.read{color:var(--accent-dark);font-weight:700;margin:18px 0 0}
+form.contact-form{margin-top:24px}
+form.contact-form label{display:block;font-weight:600;font-size:15px;margin:16px 0 6px;color:var(--ink)}
+form.contact-form input,form.contact-form textarea{width:100%;font-family:inherit;font-size:16px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--body)}
+form.contact-form textarea{min-height:140px;resize:vertical}
+form.contact-form button{margin-top:20px;background:#0E213F;color:#fff;border:none;border-radius:999px;padding:13px 28px;font-family:inherit;font-size:16px;font-weight:600;cursor:pointer;min-height:44px}
+form.contact-form button:disabled{opacity:.6;cursor:wait}
+.form-note{font-size:14px;color:var(--muted);margin-top:12px}
+.form-status{display:none;margin-top:16px;padding:14px 16px;border-radius:10px;font-size:15px}
+.form-status.success{display:block;background:#e6f4ea;color:#137333;border:1px solid #a8dab5}
+.form-status.error{display:block;background:#fce8e6;color:#a50e0e;border:1px solid #f5a9a2}
+.hp-field{position:absolute;left:-9999px;top:-9999px;height:1px;width:1px;overflow:hidden}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do you become an AI product manager?","acceptedAnswer":{"@type":"Answer","text":"Build in stages: product foundations, AI and ML literacy, building with LLMs, evaluation and data, then shipping AI products in production. Ship something small every week and learn where the model breaks."}},{"@type":"Question","name":"Do AI product managers need to train models?","acceptedAnswer":{"@type":"Answer","text":"No. You need to explain what a model can and cannot do, what training and inference mean, why models hallucinate, and what retrieval does, well enough to argue trade-offs with engineers."}},{"@type":"Question","name":"What separates AI PMs from PMs who added a chatbot?","acceptedAnswer":{"@type":"Answer","text":"Evaluation. An AI product manager can prove the product got better with real test cases scored against every prompt, model or data change, instead of going by feel."}}]}
 </script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://yeasinahammed.com/"}, {"@type": "ListItem", "position": 2, "name": "Insights", "item": "https://yeasinahammed.com/insights/"}, {"@type": "ListItem", "position": 3, "name": "The AI product manager journey: skills, stages and resources", "item": "https://yeasinahammed.com/insights/ai-product-manager-journey/"}]}
+</script>
 </head>
-<body>
-<header>
-  <a class="brand" href="https://yeasinahammed.com/">Yeasin Ahammed</a>
-  <nav><a href="https://yeasinahammed.com/">Home</a></nav>
-</header>
-<main>
-<article>
-<p><a class="back" href="/insights/">Back to Insights</a></p>
+<body><div id="progress" aria-hidden="true"></div><a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap"><a class="brand" href="https://yeasinahammed.com/">Yeasin Ahammed</a>
+<nav class="main" aria-label="Main">
+<a href="https://yeasinahammed.com/">Home</a>
+<a href="https://yeasinahammed.com/insights/" aria-current="page">Insights</a>
+<a href="https://yeasinahammed.com/consulting/">Consulting</a>
+<a href="https://yeasinahammed.com/contact/">Contact</a>
+</nav></div></header>
+<main id="main" class="column">
+<p style="margin:0"><a class="back" href="https://yeasinahammed.com/insights/">&larr; Back to Insights</a></p>
 <h1>The AI product manager journey: skills, stages and resources</h1>
-<p class="meta">Yeasin Ahammed, 15 December 2026</p>
-
+<p class="byline">By <a href="https://yeasinahammed.com/about/">Yeasin Ahammed</a>, product manager in Dhaka (fintech, payments, logistics), Lead Instructor for Product Management Training. 15 December 2026. Updated 19 December 2026 &middot; 8 min read.</p>
+<nav class="toc" aria-label="Table of contents"><h2>On this page</h2><ol><li><a href="#quick-answer-how-to-become-an-ai-product-manager">Quick answer: how to become an AI product manager</a></li><li><a href="#what-an-ai-product-manager-does-differently">What an AI product manager does differently</a></li><li><a href="#stage-1-product-foundations">Stage 1: Product foundations</a></li><li><a href="#stage-2-ai-and-ml-literacy">Stage 2: AI and ML literacy</a></li><li><a href="#stage-3-building-with-llms">Stage 3: Building with LLMs</a></li><li><a href="#stage-4-evaluation-and-data">Stage 4: Evaluation and data</a></li><li><a href="#stage-5-shipping-ai-products">Stage 5: Shipping AI products</a></li><li><a href="#paid-programs-honestly">Paid programs, honestly</a></li><li><a href="#a-realistic-timeline">A realistic timeline</a></li><li><a href="#mistakes-to-avoid">Mistakes to avoid</a></li><li><a href="#how-i-am-doing-it">How I am doing it</a></li><li><a href="#frequently-asked-questions">Frequently asked questions</a></li></ol></nav>
+<article>
 <p>Every product manager I know is asking the same question right now. How do I become an AI product manager? I am asking it too, and I am answering it the only way I trust. By building. This week I am shipping one small AI project a day on <a href="https://github.com/MrProbeM">my GitHub</a>. At work I built AI-Mohajaan, a Bangla assistant that answers truck owners' questions about their own trips, payments and earnings. On my own time I built a <a href="https://yeasinahammed.com/voiceai/">voice AI platform prototype</a>, with agents, a knowledge base and call analytics. None of this makes me an expert. It does make the journey concrete. This is the path as I see it, stage by stage, with the resources I would actually use.</p>
 
-<h2>What an AI product manager does differently</h2>
+<h2 id="quick-answer-how-to-become-an-ai-product-manager">Quick answer: how to become an AI product manager</h2>
+<p>An AI product manager is a product manager who can also judge what AI can and cannot do, design around its failures, and measure output quality, not just ship features. The journey has five stages: product foundations, AI literacy, building small AI products yourself, evaluation and guardrails, then leading AI strategy. You do not need to train models. You do need hands-on proof, which is why this guide pairs each stage with resources and small builds.</p>
+
+<h2 id="what-an-ai-product-manager-does-differently">What an AI product manager does differently</h2>
 <p>A regular PM ships features that behave the same way every time. You write the spec, engineering builds it, and the button does what the button does. An AI PM ships behaviour that is probabilistic. The model answers well most of the time, and sometimes it answers wrong with full confidence. Your job changes in three ways.</p>
 <p>First, you define quality, not just features. "The assistant should answer payment questions" is not a spec. You need examples of good answers, bad answers, and the line between them. Second, you own cost and latency. Every answer costs money and takes time, and both are product decisions. Third, you design for failure. What does the product do when the model is unsure, or wrong, or down? A human handoff is a feature, not an apology.</p>
 <p>The core PM skills do not go away. Discovery, strategy, metrics and communication matter more, not less. <a href="https://www.lennysnewsletter.com/p/how-ai-will-impact-product-management">Lenny Rachitsky makes this point well</a> in his writing on how AI changes the PM role. AI takes over drafting and analysis first. Judgment, product sense and being the glue of the team become the differentiator.</p>
 
-<h2>Stage 1: Product foundations</h2>
+<h2 id="stage-1-product-foundations">Stage 1: Product foundations</h2>
 <p>Start with classic product craft, because AI does not fix weak discovery. You still need to talk to users every week, find a real problem, and know which risks can kill the product. Marty Cagan's <em>Inspired</em> is still the best single book on how strong product teams work. Teresa Torres' <em>Continuous Discovery Habits</em> teaches the weekly customer conversation habit that AI products need even more, because model behaviour surprises you in ways users will show you first.</p>
 <p>If you already work as a PM, do not restart here. Audit yourself honestly and move on. This stage is about habits, not certificates.</p>
 
-<h2>Stage 2: AI and ML literacy</h2>
+<h2 id="stage-2-ai-and-ml-literacy">Stage 2: AI and ML literacy</h2>
 <p>You do not need to train models. You do need to explain, in plain words, what a model can and cannot do, what training and inference mean, why models hallucinate, and what retrieval does. Andrew Ng's courses are the standard starting point. <a href="https://dev.deeplearning.ai/courses/generative-ai-for-everyone">Generative AI for Everyone</a> on DeepLearning.AI is short, non-technical, and free to audit. His earlier AI for Everyone covers classic machine learning the same way.</p>
 <p>For depth, read <em>Hands-On Large Language Models</em> by Jay Alammar and Maarten Grootendorst. It builds real intuition about how LLMs work without heavy maths. If you write some code, fast.ai's Practical Deep Learning course is free and builds models from the first lesson. You are not becoming an ML engineer. You are learning enough to argue trade-offs with one.</p>
 
-<h2>Stage 3: Building with LLMs</h2>
+<h2 id="stage-3-building-with-llms">Stage 3: Building with LLMs</h2>
 <p>This is where most PMs stop too early. Reading about AI is not the skill. Building small things is. Learn prompting properly first. Anthropic's <a href="https://github.com/anthropics/prompt-eng-interactive-tutorial">free interactive prompt engineering tutorial</a> is hands-on and honest about failure modes. Then learn the building blocks around the model: retrieval over your own documents (RAG), tools and function calling, structured outputs, and context design. These decide whether a demo becomes a product.</p>
 <p>My rule at this stage is simple. Ship something small every week. A Bangla sentiment checker. A meeting notes tool. A voice agent that answers from a knowledge base. Small, finished and public beats big and planned. My own AI projects live on <a href="https://github.com/MrProbeM">GitHub</a> for exactly this reason. Each one taught me something a course could not, usually about where the model breaks.</p>
 
-<h2>Stage 4: Evaluation and data</h2>
+<h2 id="stage-4-evaluation-and-data">Stage 4: Evaluation and data</h2>
 <p>This is the stage that separates AI PMs from PMs who added a chatbot. Evaluation means you can prove the product got better, not just feel it. You build a set of real test cases. You score answers against them every time you change a prompt, a model or the data. You read the failures yourself, in bulk, until patterns appear.</p>
 <p>Chip Huyen's <em>Designing Machine Learning Systems</em> is the book I would hand to any PM entering this stage. For practice, tools like PromptFoo and RAGAS exist for eval pipelines, and Reforge now runs a dedicated AI Evals course for PMs who are already shipping. Data is the other half. AI-Mohajaan only works because it answers from the truck owner's own retrieved data, not from the model's memory. Knowing what data you have, how clean it is, and who owns it is product work.</p>
 
-<h2>Stage 5: Shipping AI products</h2>
+<h2 id="stage-5-shipping-ai-products">Stage 5: Shipping AI products</h2>
 <p>The last stage is production reality. Cost per answer. Latency on a cheap phone with weak internet. Guardrails so the assistant does not promise what the business cannot do. Privacy, consent and regulation. In Bangladesh this also means Bangla, and not just formal Bangla. Real users mix Bangla, English and Roman Bangla in one sentence. My voice AI prototype taught me that fast. A model that demos well in English can still fail your actual users.</p>
 <p>Shipping also means saying no. Not every problem needs AI. If a form, a rule or a phone call solves it cheaper and safer, ship that. The best AI PMs I read about start from the problem and the data, and reach for AI last.</p>
 
-<h2>Paid programs, honestly</h2>
+<h2 id="paid-programs-honestly">Paid programs, honestly</h2>
 <p>Free resources can take you far. Paid programs buy structure, feedback and a network. The names that come up again and again are Reforge's AI tracks for senior PMs, Product School's AI Product Management Certification, and Marily Nika's AI PM bootcamp on Maven. They cost real money, roughly from one and a half to several thousand dollars. A current comparison of the main options is <a href="https://4geeks.com/en/blog/ai-tools/ai-product-manager-courses">here</a>, and a verified catalog of courses, free and paid, is maintained <a href="https://github.com/ombharatiya/ai-for-product-managers/blob/HEAD/09-resources/courses.md">in this GitHub repository</a>.</p>
 <p>My honest advice: build first, pay later. A certificate without a shipped product convinces nobody. A shipped product makes every course more useful, because you know which questions to ask.</p>
 
-<h2>A realistic timeline</h2>
+<h2 id="a-realistic-timeline">A realistic timeline</h2>
 <p>If you are already a working PM, give it six months at a steady pace. Month one and two for literacy. Month three and four for building small things weekly. Month five for evaluation practice on something real. Month six for shipping one proper AI feature or product and writing about what you learned. Two roadmaps I found useful while planning my own path are <a href="https://www.kdnuggets.com/the-roadmap-to-becoming-an-ai-product-manager-in-2026">the KDnuggets AI PM roadmap for 2026</a> and <a href="https://www.abhisekbose.me/blog/ai-product-manager-roadmap">this free-resources roadmap</a>, which makes the same point I keep coming back to. Build proof at every stage.</p>
 
-<h2>Mistakes to avoid</h2>
+<h2 id="mistakes-to-avoid">Mistakes to avoid</h2>
 <p>Do not start with a certificate. Do not build a chatbot because everyone has one. Do not demo only in English if your users speak Bangla. Do not skip evaluation because the demo looked good once. And do not hide the limits of what you built. My voice AI platform is a prototype. Real phone calling needs a telephony provider, and I say so plainly. Honesty about limits is part of the job.</p>
 
-<h2>How I am doing it</h2>
+<h2 id="how-i-am-doing-it">How I am doing it</h2>
 <p>I teach product management at Skill Jobs, and I tell my students the same thing I am doing myself. Learn in public. Ship small. Measure honestly. This week that means one AI project a day. Next it means taking AI-Mohajaan further, with better evaluation on real questions from truck owners. The journey is not a title change. It is a set of habits, practised where users can see them.</p>
 <p>If you are starting this journey from Bangladesh, start where I did. One course, one small build, one honest write-up. Then repeat.</p>
-<h2>Frequently asked questions</h2>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
 <p><strong>How do you become an AI product manager?</strong> Build in stages: product foundations, AI and ML literacy, building with LLMs, evaluation and data, then shipping AI products in production. Ship something small every week and learn where the model breaks.</p>
 <p><strong>Do AI product managers need to train models?</strong> No. You need to explain what a model can and cannot do, what training and inference mean, why models hallucinate, and what retrieval does, well enough to argue trade-offs with engineers.</p>
 <p><strong>What separates AI PMs from PMs who added a chatbot?</strong> Evaluation. An AI product manager can prove the product got better with real test cases scored against every prompt, model or data change, instead of going by feel.</p>
-<h2>Related reading</h2>
-<ul>
-<li><a href="/insights/how-to-become-a-product-manager-in-bangladesh/">How to become a product manager in Bangladesh</a></li>
-<li><a href="/insights/product-manager-freelance-side-income/">Freelancing and side income for product managers</a></li>
-<li><a href="/consulting/">AI and 0-to-1 product consulting</a></li>
-</ul>
 </article>
+<div class="share" aria-label="Share this article"><strong>Share</strong>
+<a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fyeasinahammed.com%2Finsights%2Fai-product-manager-journey%2F" target="_blank" rel="noopener">LinkedIn</a>
+<a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fyeasinahammed.com%2Finsights%2Fai-product-manager-journey%2F" target="_blank" rel="noopener">Facebook</a>
+<a href="https://wa.me/?text=The%20AI%20product%20manager%20journey%3A%20skills%2C%20stages%20and%20resources%20https%3A%2F%2Fyeasinahammed.com%2Finsights%2Fai-product-manager-journey%2F" target="_blank" rel="noopener">WhatsApp</a>
+<button type="button" id="copy" aria-live="polite">Copy link</button></div>
+<h2 style="font-size:28px">Related reading</h2>
+<div class="related">
+<div class="rcard"><p class="meta"><span class="chip">Career</span></p><h3><a href="/insights/how-to-become-a-product-manager-in-bangladesh/">How to become a product manager in Bangladesh</a></h3><p>Paths in, skills that matter, where PM jobs are posted, interview prep, honest salary talk and a 90-day starter plan, from a PM who came up through business analysis..</p></div>
+<div class="rcard"><p class="meta"><span class="chip">Career</span></p><h3><a href="/insights/product-manager-freelance-side-income/">Freelancing and side income for product managers</a></h3><p>Freelance product manager work, PM consulting, fractional roles, teaching and other side income paths, with realistic rates, a first-client playbook, and how getting paid works from Bangladesh..</p></div>
+<div class="rcard"><p class="meta"><span class="chip">Consulting</span></p><h3><a href="/consulting/">AI and 0-to-1 product consulting</a></h3><p>Product audits, 0-to-1 builds, fintech and payments consulting, and PM mentorship.</p></div>
+<div class="rcard"><p class="meta"><span class="chip">Guides</span></p><h3><a href="/insights/product-management-terms-glossary/">100 product management terms: a PM glossary for beginners</a></h3><p>A plain-English PM glossary of 100 product management and tech terms: product basics, APIs, data, cloud, security, design and AI, for PMs from non-technical backgrounds..</p></div>
+</div>
+<div class="cta"><h2>Planning a product or a PM career move?</h2><p>I take a small number of consulting conversations each month. See <a href="https://yeasinahammed.com/consulting/">product management consulting</a> or write to <a href="mailto:pm@yeasinahammed.com">pm@yeasinahammed.com</a>.</p></div>
 </main>
-<footer>
-  <p>Yeasin Ahammed, Product Manager, Dhaka, Bangladesh<br />
-  Email: <a href="mailto:pm@yeasinahammed.com">pm@yeasinahammed.com</a><br />
-  LinkedIn: <a href="https://www.linkedin.com/in/yeasin-ahammed">linkedin.com/in/yeasin-ahammed</a></p>
-  <p><a href="/insights/">Back to Insights</a> | <a href="https://yeasinahammed.com/">Back to yeasinahammed.com</a></p>
-</footer>
+<footer class="site"><div class="wrap"><p>Yeasin Ahammed, Product Manager, Dhaka, Bangladesh<br>
+Email: <a href="mailto:pm@yeasinahammed.com">pm@yeasinahammed.com</a> &middot;
+LinkedIn: <a href="https://www.linkedin.com/in/yeasin-ahammed">linkedin.com/in/yeasin-ahammed</a></p>
+<p><a href="https://yeasinahammed.com/">Back to yeasinahammed.com</a></p></div></footer>
+<button id="top" type="button" aria-label="Back to top">&uarr;</button>
+<script>
+var bar=document.getElementById('progress'),topBtn=document.getElementById('top');
+function onScroll(){var h=document.documentElement,max=h.scrollHeight-h.clientHeight;
+bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';
+topBtn.classList.toggle('show',h.scrollTop>700);}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+topBtn.addEventListener('click',function(){scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});});
+document.getElementById('copy').addEventListener('click',function(){var b=this;
+function done(){b.textContent='Link copied';setTimeout(function(){b.textContent='Copy link';},2000);}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText('https://yeasinahammed.com/insights/ai-product-manager-journey/').then(done,done);}else{done();}});
+</script>
 </body>
 </html>

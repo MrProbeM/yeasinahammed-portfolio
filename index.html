@@ -470,6 +470,65 @@ footer a:hover{color:var(--accent-strong)}
   .tl-body{transition:none}
   .project, .field-card, .cert, .impact-card, .cert-badge{transition:none}
 }
+
+/* ===== Preview v2: modern sliders, buttons, text (order unchanged) ===== */
+:root{--ease:cubic-bezier(.22,.8,.28,1);--dur-micro:150ms;--dur-ui:250ms;--radius-btn:999px;--focus-ring:0 0 0 3px var(--bg),0 0 0 6px var(--gold)}
+.preview-banner{position:relative;z-index:80;background:var(--navy);color:#F3EFE6;text-align:center;font-size:13.5px;font-weight:600;padding:9px 16px;letter-spacing:.01em}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* --- Text system --- */
+body{font-size:16.5px;line-height:1.65;text-rendering:optimizeLegibility}
+h1,h2.section-title{text-wrap:balance}
+.section-lead{font-size:17.5px;line-height:1.65;max-width:65ch;text-wrap:pretty}
+.kicker{letter-spacing:.16em}
+.hero-line{max-width:58ch;text-wrap:pretty}
+.stat-num,.impact-num,.moments-count{font-variant-numeric:tabular-nums}
+.moment-caption h3{font-size:19px;line-height:1.35;text-wrap:balance}
+.moment-caption p{font-size:15.5px;line-height:1.65;max-width:68ch}
+/* --- Buttons: hierarchy + press feedback (150ms, transform/opacity/shadow only) --- */
+.btn{border-radius:var(--radius-btn);padding:13px 24px;min-height:50px;transition:transform var(--dur-micro) var(--ease),background-color var(--dur-micro) ease,color var(--dur-micro) ease,border-color var(--dur-micro) ease,box-shadow var(--dur-micro) ease}
+.btn-primary{box-shadow:0 8px 20px rgba(14,33,63,.18)}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 12px 26px rgba(14,33,63,.22)}
+.btn-secondary:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(0) scale(.97);box-shadow:none}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:none;box-shadow:var(--focus-ring)}
+.hero-actions .btn-primary{padding:14px 28px;font-size:16px}
+/* --- Cards: subtle lift --- */
+.impact-card,.project,.field-card,.cert,.community-card{transition:transform var(--dur-ui) var(--ease),box-shadow var(--dur-ui) var(--ease)}
+@media (hover:hover){.impact-card:hover,.project:hover,.field-card:hover,.cert:hover,.community-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}}
+/* --- Modern slider: scroll-snap + peek --- */
+.moments-card{border-radius:24px}
+.moments-viewport{overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;background:transparent;cursor:grab}
+.moments-viewport::-webkit-scrollbar{display:none}
+.moments-viewport.dragging{cursor:grabbing;scroll-snap-type:none}
+.moments-viewport:focus-visible{outline:none;box-shadow:inset var(--focus-ring)}
+.moments-track{display:flex;gap:16px;padding:16px;transition:none;align-items:stretch}
+.moment-slide{flex:0 0 min(88%,860px);scroll-snap-align:start;scroll-snap-stop:always;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--surface);display:flex;flex-direction:column}
+.moment-media{height:min(52vh,480px);min-height:280px;object-fit:contain;background:#0A1526;width:100%}
+.moment-caption{padding:16px 22px 18px;flex:1;display:flex;flex-direction:column;justify-content:flex-start}.moment-caption p{line-height:1.55}
+@media (max-width:640px){.moment-slide{flex-basis:86%}.moments-track{gap:12px;padding:12px}.moment-media{height:38vh;min-height:220px}.moment-caption{padding:14px 16px 16px}.moment-caption h3{font-size:17px;margin-bottom:4px}.moment-caption p{font-size:14.8px;line-height:1.5}}
+/* controls: 44px arrows, progress segments with real targets, pause */
+.moments-bar{padding:4px 18px 18px;gap:12px}
+.moment-arrow{width:46px;height:46px;transition:transform var(--dur-micro) var(--ease),background-color var(--dur-micro) ease,border-color var(--dur-micro) ease,color var(--dur-micro) ease}
+.moment-arrow:hover{transform:translateY(-1px)}
+.moment-arrow:active{transform:scale(.94)}
+.moment-arrow:disabled{opacity:.35;cursor:default;transform:none}
+.moments-dots{gap:4px;flex:1;justify-content:center;min-width:120px}
+.moment-dot{width:auto;height:28px;flex:1;max-width:44px;border:none;background:transparent;padding:11px 2px;cursor:pointer;position:relative;transform:none}
+.moment-dot::before{content:"";display:block;height:5px;border-radius:999px;background:var(--line);transition:background-color var(--dur-ui) ease}
+.moment-dot[aria-current="true"]{background:transparent;transform:none}
+.moment-dot[aria-current="true"]::before{background:var(--accent)}
+.moment-dot:hover::before{background:var(--accent)}
+.moment-pause{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:15px;cursor:pointer;display:grid;place-items:center;transition:transform var(--dur-micro) var(--ease),border-color var(--dur-micro) ease,color var(--dur-micro) ease}
+.moment-pause:hover{border-color:var(--accent);color:var(--accent-strong)}
+.moment-pause:active{transform:scale(.94)}
+/* nav + back to top polish */
+header.nav{transition:box-shadow var(--dur-ui) ease}
+header.nav.scrolled{box-shadow:0 8px 30px rgba(14,33,63,.10)}
+#toTop{transition:opacity var(--dur-ui) ease,transform var(--dur-ui) var(--ease),background-color var(--dur-micro) ease}
+#toTop:active{transform:scale(.94)}
+@media (prefers-reduced-motion:reduce){.btn,.moment-arrow,.moment-pause,.impact-card,.project,.field-card,.cert,.community-card{transition:none}.btn:hover,.moment-arrow:hover{transform:none}.moments-viewport{scroll-behavior:auto}}
+
 </style>
 </head>
 <body>
@@ -509,7 +568,7 @@ footer a:hover{color:var(--accent-strong)}
           <div class="hero-actions">
             <a class="btn btn-primary" href="https://www.linkedin.com/in/yeasin-ahammed" target="_blank" rel="noopener">in&nbsp; Connect on LinkedIn ↗</a>
             <a class="btn btn-secondary" href="https://github.com/MrProbeM" target="_blank" rel="noopener">GitHub — Projects ↗</a>
-            <a class="btn btn-secondary" href="mailto:pm@yeasinahammed.com">✉&nbsp; pm@yeasinahammed.com</a>
+            <a class="btn btn-secondary" href="mailto:pm@yeasinahammed.com">pm@yeasinahammed.com</a>
           </div>
           <div class="hero-meta">
             <span>📍 Based in Dhaka, Bangladesh</span>
@@ -548,55 +607,55 @@ footer a:hover{color:var(--accent-strong)}
       
       </div>
       <div class="moments-card" id="momentsCard">
-        <div class="moments-viewport" id="momentsViewport">
+        <div class="moments-viewport" id="momentsViewport" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Photo slider. Use left and right arrow keys.">
           <div class="moments-track" id="momentsTrack">
             <figure class="moment-slide" style="margin:0;">
               <img class="moment-media" src="/assets/yeasin-ahammed-presenting-the-driver-vs-navigator-session-li.jpg" alt="Yeasin Ahammed presenting the Driver vs. Navigator session live with Product Peers BD" loading="lazy" decoding="async" />
               <figcaption class="moment-caption">
                 <h3>Product Peers BD live session</h3>
-                <p>Driver vs. Navigator — live session with Product Peers BD. Project management is doing things right; product management is doing the right things.</p>
+                <p>Driver vs. Navigator: product management is doing the right things.</p>
               </figcaption>
             </figure>
             <figure class="moment-slide" style="margin:0;">
               <img class="moment-media" src="/assets/yeasin-ahammed-speaking-at-the-connect-product-minds-event-j.jpg" alt="Yeasin Ahammed speaking at the Connect Product Minds event, January 2026" loading="lazy" decoding="async" />
               <figcaption class="moment-caption">
                 <h3>Connect Product Minds event</h3>
-                <p>Connect Product Minds, January 2026 — sharing my product journey: the wins, the mistakes, the challenges and the lessons that shaped how I build products in real life. No theory, just practical stories.</p>
+                <p>Sharing my product journey: wins, mistakes and practical lessons. No theory.</p>
               </figcaption>
             </figure>
             <figure class="moment-slide" style="margin:0;">
               <img class="moment-media" src="/assets/yeasin-ahammed-at-the-truck-lagbe-free-health-and-eye-check-.jpg" alt="Yeasin Ahammed at the Truck Lagbe free health and eye check camp, Tejgaon Truck Stand, Dhaka" loading="lazy" decoding="async" />
               <figcaption class="moment-caption">
                 <h3>Truck Lagbe free health and eye check camp</h3>
-                <p>Free health and eye check camp at Tejgaon Truck Stand, Dhaka — for truck owners, drivers and workers, on National Road Safety Day. A healthy driver means a safe road, a safe Bangladesh.</p>
+                <p>Free health and eye check camp for truck owners, drivers and workers.</p>
               </figcaption>
             </figure>
             <figure class="moment-slide" style="margin:0;">
               <img class="moment-media" src="/assets/yeasin-ahammed-accepting-a-token-of-appreciation-at-iba-univ.jpg" alt="Yeasin Ahammed accepting a token of appreciation at IBA, University of Dhaka" loading="lazy" decoding="async" />
               <figcaption class="moment-caption">
                 <h3>Token of appreciation</h3>
-                <p>Honored to accept a token of appreciation from Professor Sheikh Morshed Jahan at IBA, University of Dhaka — shaping the future of digital product management in Bangladesh.</p>
+                <p>Token of appreciation from Professor Sheikh Morshed Jahan at IBA, University of Dhaka.</p>
               </figcaption>
             </figure>
             <figure class="moment-slide" style="margin:0;">
               <img class="moment-media" src="/assets/yeasin-ahammed-at-the-launch-of-the-apon-bazaar-digital-stor.jpg" alt="Yeasin Ahammed at the launch of the Apon Bazaar Digital Store" loading="lazy" decoding="async" />
               <figcaption class="moment-caption">
                 <h3>Apon Bazaar Digital Store launch</h3>
-                <p>Introducing Apon Bazaar Digital Store — built for RMG workers, the heroes of Bangladesh. Interest-free grocery credit, discounts, loyalty points, and free health and life insurance for a year.</p>
+                <p>Digital store for RMG workers: interest-free grocery credit, discounts and insurance.</p>
               </figcaption>
             </figure>
             <figure class="moment-slide" style="margin:0;">
               <img class="moment-media" src="/assets/apon-bazaar-and-a2i-partnership-agreement-signing-ceremony.jpg" alt="Apon Bazaar and a2i partnership agreement signing ceremony" loading="lazy" decoding="async" />
               <figcaption class="moment-caption">
                 <h3>Apon Bazaar and a2i partnership</h3>
-                <p>Apon Bazaar 🤝 a2i — Aspire to Innovate. A partnership for women's financial inclusion, recognised at the FinLab BD Fintech Innovation Challenge in the Women's Financial Inclusion category.</p>
+                <p>Partnership for women's financial inclusion, recognised at FinLab BD.</p>
               </figcaption>
             </figure>
             <figure class="moment-slide" style="margin:0;">
               <img class="moment-media" src="/assets/yeasin-ahammed-receiving-a-gift-box-as-top-performer-of-the-.jpg" alt="Yeasin Ahammed receiving a gift box as Top Performer of the Year at Sookh from COO Tuhin Sir" loading="lazy" decoding="async" />
               <figcaption class="moment-caption">
                 <h3>Top Performer of the Year — Sookh</h3>
-                <p>Top Performer of the Year at Sookh — receiving a gift box from our COO, Tuhin Sir. It's really a pride and honor for me. Thank you for believing in me, Sookh!</p>
+                <p>Receiving a gift box from COO Tuhin Sir. A proud moment.</p>
               </figcaption>
             </figure>
           </div>
@@ -605,6 +664,7 @@ footer a:hover{color:var(--accent-strong)}
           <div class="moments-nav">
             <button class="moment-arrow" type="button" id="momentsPrev" aria-label="Previous slide">←</button>
             <button class="moment-arrow" type="button" id="momentsNext" aria-label="Next slide">→</button>
+            <button class="moment-pause" type="button" id="momentsPause" aria-label="Pause auto-play" aria-pressed="false">❚❚</button>
           </div>
           <div class="moments-dots" id="momentsDots" role="tablist" aria-label="Choose slide"></div>
           <span class="moments-count" id="momentsCount" aria-live="polite">1 / 7</span>
@@ -622,7 +682,7 @@ footer a:hover{color:var(--accent-strong)}
         <p class="section-lead">Long before “Product Manager” was on the business card, there were chess boards, contest floors, a drone built from local parts, and a hackathon to run. Six moments from the student years that started it all.</p>
       </div>
       <div class="moments-card" id="originsCard">
-        <div class="moments-viewport" id="originsViewport">
+        <div class="moments-viewport" id="originsViewport" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Photo slider. Use left and right arrow keys.">
           <div class="moments-track" id="originsTrack">
             <figure class="moment-slide" style="margin:0;">
               <img class="moment-media" src="/assets/yeasin-ahammed-receiving-a-medal-as-winner-of-the-notre-dame.jpg" alt="Yeasin Ahammed receiving a medal as winner of the Notre Dame Chess Tournament" loading="lazy" decoding="async" />
@@ -656,14 +716,14 @@ footer a:hover{color:var(--accent-strong)}
               <img class="moment-media" src="/assets/yeasin-ahammed-and-khaled-redwan-watching-the-ndub-drone-in-.jpg" alt="Yeasin Ahammed and Khaled Redwan watching the NDUB Drone in flight above the campus field" loading="lazy" decoding="async" />
               <figcaption class="moment-caption">
                 <h3>Ten Minutes in the Sky</h3>
-                <p>The NDUB Drone — a remote-controlled drone made by the students of Notre Dame. It flew for about 10 minutes. Project captain: Yeasin Ahammed, with Khaled Redwan (CSE-2A) in a supportive role. Father Benjamin Costa CSC said: “There are many meritorious students in Bangladesh. If they can harness their potential, complex technology such as this can be made with local equipment.”</p>
+                <p>Project captain of the NDUB Drone. It flew for about 10 minutes, built with local equipment.</p>
               </figcaption>
             </figure>
             <figure class="moment-slide" style="margin:0;">
               <img class="moment-media" src="/assets/yeasin-ahammed-holding-up-the-cse-fest-17-hackathon-t-shirt-.jpg" alt="Yeasin Ahammed holding up the CSE Fest ’17 Hackathon t-shirt as lead organiser" loading="lazy" decoding="async" />
               <figcaption class="moment-caption">
                 <h3>Building the Stage</h3>
-                <p>Lead Hackathon Organizer — NDUB CSE Fest 2017 Hackathon, an inter-university event by the Notre Dame University Bangladesh Computer Club with the Dept of CSE: logic skills, idea sharing, teamwork, prize money and exciting awards.</p>
+                <p>Lead organizer of the CSE Fest 2017 inter-university hackathon.</p>
               </figcaption>
             </figure>
           </div>
@@ -672,6 +732,7 @@ footer a:hover{color:var(--accent-strong)}
           <div class="moments-nav">
             <button class="moment-arrow" type="button" id="originsPrev" aria-label="Previous slide">←</button>
             <button class="moment-arrow" type="button" id="originsNext" aria-label="Next slide">→</button>
+            <button class="moment-pause" type="button" id="originsPause" aria-label="Pause auto-play" aria-pressed="false">❚❚</button>
           </div>
           <div class="moments-dots" id="originsDots" role="tablist" aria-label="Choose slide"></div>
           <span class="moments-count" id="originsCount" aria-live="polite">1 / 6</span>
@@ -1202,8 +1263,8 @@ footer a:hover{color:var(--accent-strong)}
         <h2 class="h-serif">Let’s build the next<br />product together.</h2>
         <p>Open to conversations about product roles, fintech, logistics, ride sharing and moving in Bangladesh, and product mentorship. The fastest way to reach me is email or LinkedIn.</p>
         <div class="contact-actions">
-          <a class="btn btn-light" href="mailto:pm@yeasinahammed.com">✉&nbsp; Email me</a>
-          <a class="btn btn-outline" href="/contact/">💬&nbsp; Send a message</a>
+          <a class="btn btn-light" href="mailto:pm@yeasinahammed.com">Email me</a>
+          <a class="btn btn-outline" href="/contact/">Send a message</a>
           <a class="btn btn-outline" href="https://www.linkedin.com/in/yeasin-ahammed" target="_blank" rel="noopener">LinkedIn — /in/yeasin-ahammed ↗</a>
           <a class="btn btn-outline" href="https://github.com/MrProbeM" target="_blank" rel="noopener">GitHub — /MrProbeM ↗</a>
         </div>
@@ -1520,8 +1581,8 @@ footer a:hover{color:var(--accent-strong)}
     render();
     start();
   }
-  initSlider('moments');
-  initSlider('origins');
+  /* v2 slider replaces initSlider('moments') */
+  /* v2 slider replaces initSlider('origins') */
 
   /* ---------- Back to top ---------- */
   var toTop = document.getElementById('toTop');
@@ -1561,5 +1622,78 @@ try {
   }
 } catch (e) { /* WebMCP is optional; ignore failures. */ }
 </script>
+
+<script>
+/* Preview v2 slider engine: native scroll-snap (Swiper/Embla pattern, no library) */
+(function(){
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function initV2(prefix){
+    var vp=document.getElementById(prefix+'Viewport'), track=document.getElementById(prefix+'Track');
+    if(!vp||!track) return;
+    var slides=Array.prototype.slice.call(track.querySelectorAll('.moment-slide'));
+    var dotsBox=document.getElementById(prefix+'Dots'), count=document.getElementById(prefix+'Count');
+    var prev=document.getElementById(prefix+'Prev'), next=document.getElementById(prefix+'Next'), pauseBtn=document.getElementById(prefix+'Pause');
+    var idx=0, timer=null, userPaused=reduced, hovering=false, focused=false;
+    slides.forEach(function(sl,i){ sl.setAttribute('role','group'); sl.setAttribute('aria-roledescription','slide'); sl.setAttribute('aria-label',(i+1)+' of '+slides.length); });
+    var dots=slides.map(function(_,i){
+      var d=document.createElement('button'); d.type='button'; d.className='moment-dot';
+      d.setAttribute('aria-label','Go to slide '+(i+1));
+      d.addEventListener('click',function(){ userInteract(); goTo(i); });
+      dotsBox.appendChild(d); return d;
+    });
+    function slideLeft(i){ return slides[i].offsetLeft - track.offsetLeft - 16; }
+    function goTo(i){
+      idx=Math.max(0,Math.min(slides.length-1,i));
+      vp.scrollTo({left:slideLeft(idx),behavior:reduced?'auto':'smooth'});
+      render();
+    }
+    function render(){
+      dots.forEach(function(d,i){ d.setAttribute('aria-current', i===idx?'true':'false'); });
+      if(count) count.textContent=(idx+1)+' / '+slides.length;
+      if(prev) prev.disabled = idx===0;
+      if(next) next.disabled = idx===slides.length-1;
+      if(pauseBtn){ pauseBtn.textContent=userPaused?'▶':'❚❚'; pauseBtn.setAttribute('aria-pressed',userPaused?'true':'false'); pauseBtn.setAttribute('aria-label',userPaused?'Play auto-play':'Pause auto-play'); }
+    }
+    var ticking=false;
+    vp.addEventListener('scroll',function(){
+      if(ticking) return; ticking=true;
+      requestAnimationFrame(function(){
+        ticking=false;
+        var best=0,bd=1e12;
+        slides.forEach(function(sl,i){ var d=Math.abs(slideLeft(i)-vp.scrollLeft); if(d<bd){bd=d;best=i;} });
+        if(best!==idx){ idx=best; render(); }
+      });
+    },{passive:true});
+    function start(){ if(timer||reduced) return; timer=setInterval(function(){
+      if(document.hidden||userPaused||hovering||focused) return;
+      goTo(idx>=slides.length-1?0:idx+1);
+    },6000); }
+    function userInteract(){ /* keep autoplay unless user pauses; just reset timer phase */ if(timer){clearInterval(timer);timer=null;start();} }
+    if(prev) prev.addEventListener('click',function(){userInteract();goTo(idx-1);});
+    if(next) next.addEventListener('click',function(){userInteract();goTo(idx+1);});
+    if(pauseBtn) pauseBtn.addEventListener('click',function(){ userPaused=!userPaused; render(); });
+    vp.addEventListener('mouseenter',function(){hovering=true;});
+    vp.addEventListener('mouseleave',function(){hovering=false;});
+    vp.addEventListener('focusin',function(){focused=true;});
+    vp.addEventListener('focusout',function(){focused=false;});
+    vp.addEventListener('touchstart',function(){hovering=true;},{passive:true});
+    vp.addEventListener('touchend',function(){setTimeout(function(){hovering=false;},1500);},{passive:true});
+    vp.addEventListener('keydown',function(e){
+      if(e.key==='ArrowRight'){e.preventDefault();userInteract();goTo(idx+1);}
+      else if(e.key==='ArrowLeft'){e.preventDefault();userInteract();goTo(idx-1);}
+    });
+    /* desktop drag-to-scroll */
+    var down=false,startX=0,startL=0,moved=false;
+    vp.addEventListener('pointerdown',function(e){ if(e.pointerType!=='mouse')return; down=true;moved=false;startX=e.clientX;startL=vp.scrollLeft; vp.classList.add('dragging'); });
+    window.addEventListener('pointermove',function(e){ if(!down)return; var dx=e.clientX-startX; if(Math.abs(dx)>4)moved=true; vp.scrollLeft=startL-dx; });
+    window.addEventListener('pointerup',function(){ if(!down)return; down=false; vp.classList.remove('dragging'); if(moved) goTo(idx); });
+    render(); start();
+  }
+  initV2('moments'); initV2('origins');
+  var nav=document.querySelector('header.nav');
+  if(nav){ window.addEventListener('scroll',function(){ nav.classList.toggle('scrolled',window.scrollY>10); },{passive:true}); }
+})();
+</script>
+
 </body>
 </html>
