@@ -1,39 +1,25 @@
 # Yeasin Ahammed
 
-Product Manager, Connecting the Dots: Tech x Business x User = Impact
+Product Manager — Tech × Business × Ground Reality = Impact
 
-Yeasin Ahammed is a product manager in Dhaka, Bangladesh, positioned among the best product managers in Bangladesh. He has 7 years in product management and business analysis and builds payment, wallet, credit, marketplace, logistics and AI products end to end, from field research to production, at Truck Lagbe, Apon Bazaar and Tally Khata. At Truck Lagbe he built the marketplace wallet from the ground up, launched Bangla QR payments, led Bayna, and built AI-Mohajaan, a Bangla AI assistant for truck owners.
+Yeasin Ahammed is a Product Manager in Dhaka, Bangladesh, with 6+ years building real-economy logistics, fintech, payments, wallet, credit, e-commerce, and AI products end to end from field research to production.
 
-## At a glance
+## Three Core Impact Domains
 
-- 6+ years in product, fintech and logistics
-- 3 companies as Product Manager
-- 20M+ users across the products built
-- 0-to-1 products taken from field research to production
+1. **Trucking & Logistics (Truck Lagbe · 500K+ Truck Owners & Drivers):** Built the 0-to-1 marketplace wallet and Bangla QR payments; led Bayna security deposit end to end (+1.25% revenue, +5% trip success, legal/regulatory clearance & bKash B2B partnership); cut Marketplace Credit processing time by 33–48% via Challan Management, QuickBooks integration and wallet rules; built the rating & feedback system (76% adoption, +16% completion); launched AI-Mohajaan.
+2. **FinTech Solutions (Garments / RMG Workers & MSME Dokans · TallyKhata):** Built a formally bank-approved alternative credit scoring model for undocumented garment workers cutting loan processing time by 67% (+27% CSAT, 78% RMG demand / ৳40B embedded installment opportunity, UNCDF & a2i funded, recognized at FinLab BD, MSC worker engagement). At TallyKhata (5M+ MSME dokans), owned TallyPay (+70% IDTP adoption) and TallyCredit (−30% risk score, +27% UX satisfaction).
+3. **E-Commerce & Commercial Growth (Sookh · Honest Traders Ltd):** Built the e-commerce pricing model and operational workflows behind $3M in revenue growth, earning Top Performer of the Year.
 
-## Experience
+## Credentials & Community
 
-- **Product Manager, Truck Lagbe Ltd, Mar 2024 to present.** Owns the marketplace payment system, including a wallet built from the ground up and Bangla QR payments. Led Bayna, the security deposit product, end to end with a bKash B2B partnership.
-- **Product Manager, Digital Business, Apon Bazaar, Feb 2023 to Mar 2024.** Owned roadmaps and PRDs for digital store, credit and savings products. Built a credit scoring model with partner banks, through to formal bank approval, cutting loan processing time by 67 percent for undocumented workers.
-- **Product Manager, Product Engineering, Tally Khata, Oct 2021 to Sep 2022.** Owned the full product lifecycle for TallyPay and TallyCredit. TallyPay adoption rose 70 percent, and the TallyCredit risk score fell 30 percent.
+- **Lead Instructor, Skill Jobs:** Mentored 500+ students into PM, BA, design and leadership roles.
+- **Speaker & Jury:** Product Peers BD, SOLVIO AI Hackathon 2025 (Sheba.xyz), Bangladesh's 1st Product Case Study Competition.
+- **Credentials:** Certified Scrum Product Owner (CSPO), ACMP (IBA, University of Dhaka), MPMIS (University of Dhaka, ongoing), BSc in CSE (Notre Dame University Bangladesh), University of Michigan, UVA Darden, Reforge, Product School, Google PM Certificate.
 
-Yeasin is a Certified Scrum Product Owner (CSPO), holds an Advanced Certificate for Management Professionals from IBA, University of Dhaka, and is studying for a Master of Professional MIS at the University of Dhaka. He also teaches product management as Lead Instructor at Skill Jobs, mentoring more than 500 students, and speaks at Product Peers BD.
+## Consulting & Links
 
-## Consulting
-
-Yeasin offers product management consulting in Bangladesh: product audits and strategy, 0-to-1 builds for wallets and payments, fintech and payments consulting, marketplace, ride sharing and moving product work, and PM mentorship and interview prep. Contact for rates through pm@yeasinahammed.com or the contact form at https://yeasinahammed.com/contact/. Details: https://yeasinahammed.com/consulting/
-
-## Insights
-
-Articles on product management in Bangladesh: fintech and payments product management, credit scoring for undocumented workers, the AI product manager journey, how to become a product manager in Bangladesh, and freelance product management and side income. Read them at https://yeasinahammed.com/insights/
-
-## Links
-
+- Consulting: https://yeasinahammed.com/consulting/
+- Insights (19 articles): https://yeasinahammed.com/insights/
+- Contact: https://yeasinahammed.com/contact/ | pm@yeasinahammed.com
 - LinkedIn: https://www.linkedin.com/in/yeasin-ahammed
 - GitHub: https://github.com/MrProbeM
-- Email: pm@yeasinahammed.com
-- Consulting: https://yeasinahammed.com/consulting/
-- Insights: https://yeasinahammed.com/insights/
-- Merchant Pulse prototype: https://yeasinahammed.com/merchant-pulse/
-- About: https://yeasinahammed.com/about/
-- Contact: https://yeasinahammed.com/contact/
