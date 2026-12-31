@@ -316,27 +316,27 @@ footer a:hover { color: var(--accent); }
           <button class="topic-pill" type="button" data-topic="Product Role / Speaking" aria-pressed="false">Role / Speaking</button>
         </div>
 
-        <form id="contactForm" novalidate>
+        <form id="contactForm" toolname="send_contact_inquiry" tooldescription="Send a product management consulting, hiring, speaking, or mentorship inquiry directly to Yeasin Ahammed." novalidate>
           <input type="hidden" id="cf-topic" name="topic" value="" />
           <div class="field-row">
             <div class="field">
               <label for="cf-name">Your name *</label>
-              <input id="cf-name" name="name" type="text" required maxlength="100" autocomplete="name" placeholder="Your full name" />
+              <input id="cf-name" name="name" toolparamdescription="Full name of the sender" type="text" required maxlength="100" autocomplete="name" placeholder="Your full name" />
             </div>
             <div class="field">
               <label for="cf-email">Your email *</label>
-              <input id="cf-email" name="email" type="email" required maxlength="100" autocomplete="email" placeholder="you@company.com" />
+              <input id="cf-email" name="email" toolparamdescription="Valid email address for reply" type="email" required maxlength="100" autocomplete="email" placeholder="you@company.com" />
             </div>
           </div>
 
           <div class="field">
             <label for="cf-company">Company or Role (optional)</label>
-            <input id="cf-company" name="company" type="text" maxlength="100" autocomplete="organization" placeholder="e.g. Founder at Acme, or Aspiring PM" />
+            <input id="cf-company" name="company" toolparamdescription="Optional company name or role" type="text" maxlength="100" autocomplete="organization" placeholder="e.g. Founder at Acme, or Aspiring PM" />
           </div>
 
           <div class="field">
             <label for="cf-message">Tell me what you’re building or where you’re stuck *</label>
-            <textarea id="cf-message" name="message" required maxlength="5000" placeholder="Two or three sentences is plenty to get started..."></textarea>
+            <textarea id="cf-message" name="message" toolparamdescription="Details about the product, challenge, or inquiry" required maxlength="5000" placeholder="Two or three sentences is plenty to get started..."></textarea>
           </div>
 
           <div class="hp-field" aria-hidden="true">
@@ -454,6 +454,27 @@ footer a:hover { color: var(--accent); }
         p.setAttribute('aria-pressed', 'true');
       }
     });
+  }
+
+  if (typeof navigator !== 'undefined' && navigator.modelContext && typeof navigator.modelContext.registerTool === 'function') {
+    try {
+      navigator.modelContext.registerTool({
+        name: 'prefill_contact_form',
+        description: 'Select an inquiry topic and pre-fill the contact form for Yeasin Ahammed.',
+        inputSchema: {
+          type: 'object',
+          properties: {
+            topic: { type: 'string', description: 'Inquiry topic (e.g. Product Audit & Strategy, 0-to-1 Product Build, FinTech & Payments Consulting, PM Mentorship & Interview Prep)' },
+            message: { type: 'string', description: 'Draft inquiry message' }
+          }
+        },
+        execute: async function (args) {
+          if (args && args.topic) selectTopic(args.topic);
+          if (args && args.message) document.getElementById('cf-message').value = args.message;
+          return { status: 'prefilled', topic: topicInput.value };
+        }
+      });
+    } catch (e) {}
   }
 })();
 </script>
