@@ -15,3 +15,10 @@
 <IfModule mod_headers.c>
   Header set Link "</llms.txt>; rel=alternate; type=text/plain, </index.md>; rel=alternate; type=text/markdown"
 </IfModule>
+
+# Efficient cache lifetimes for static images & icons (1 year)
+<IfModule mod_headers.c>
+  <FilesMatch "\.(jpg|jpeg|png|webp|gif|svg|ico)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
