@@ -44,8 +44,8 @@
 {"@context":"https://schema.org","@type":"Person","@id":"https://yeasinahammed.com/#yeasin-ahammed","name":"Yeasin Ahammed","alternateName":"Yeasin","jobTitle":"Product Manager","description":"Yeasin Ahammed is a product manager in Dhaka, Bangladesh, positioned among the best product managers in Bangladesh. He builds fintech, payments, wallet, credit, marketplace, logistics, e-commerce and AI products at Truck Lagbe and beyond, teaches product management at Skill Jobs to more than 500 students, and speaks at Product Peers BD.","url":"https://yeasinahammed.com/","mainEntityOfPage":"https://yeasinahammed.com/about/","email":"pm@yeasinahammed.com","image":"https://yeasinahammed.com/assets/yeasin-ahammed.jpg","address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"},"worksFor":{"@type":"Organization","name":"Truck Lagbe","url":"https://trucklagbe.com"},"affiliation":[{"@type":"Organization","name":"Skill Jobs","description":"Lead Instructor, Product Management Training"},{"@type":"Organization","name":"Product Peers BD","description":"Speaker"}],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Notre Dame University Bangladesh"},{"@type":"CollegeOrUniversity","name":"Institute of Business Administration, University of Dhaka","description":"Advanced Certificate for Management Professionals"}],"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"Certified Scrum Product Owner (CSPO)"},{"@type":"EducationalOccupationalCredential","name":"Advanced Certificate for Management Professionals, IBA, University of Dhaka"}],"knowsAbout":["Product Management","Fintech","Digital Payments","Mobile Wallets","Bangla QR","Credit Scoring","Marketplace Products","Logistics Technology","E-Commerce Pricing","AI Products","Product Management Consulting","Product Strategy"],"sameAs":["https://www.linkedin.com/in/yeasin-ahammed","https://github.com/MrProbeM"]}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"Yeasin Ahammed","url":"https://yeasinahammed.com/","description":"Personal portfolio of Yeasin Ahammed, Product Manager in Dhaka, Bangladesh.","address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"},"sameAs":["https://www.linkedin.com/in/yeasin-ahammed","https://github.com/MrProbeM"]}
-</script>
+{"@context":"https://schema.org","@type":"Organization","@id":"https://yeasinahammed.com/#organization","name":"Yeasin Ahammed — Product Management & Consulting","alternateName":"Yeasin Ahammed","url":"https://yeasinahammed.com/","logo":{"@type":"ImageObject","url":"https://yeasinahammed.com/favicon.png","width":512,"height":512},"image":"https://yeasinahammed.com/assets/yeasin-ahammed.jpg","description":"Personal portfolio and product management consulting practice of Yeasin Ahammed in Dhaka, Bangladesh, specializing in logistics, fintech, payments, wallets, credit scoring, e-commerce pricing, and AI products.","email":"pm@yeasinahammed.com","founder":{"@id":"https://yeasinahammed.com/#yeasin-ahammed"},"foundingDate":"2020","areaServed":[{"@type":"Country","name":"Bangladesh"},{"@type":"Place","name":"Worldwide (Remote)"}],"address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressRegion":"Dhaka Division","postalCode":"1200","addressCountry":"BD"},"contactPoint":[{"@type":"ContactPoint","contactType":"customer service","email":"pm@yeasinahammed.com","url":"https://yeasinahammed.com/contact/","areaServed":["BD","Worldwide"],"availableLanguage":["Bengali","English"]}],"knowsAbout":["Product Management","Fintech","Digital Payments","Mobile Wallets","Bangla QR","Credit Scoring","Logistics Technology","E-Commerce Pricing","AI Products","Product Management Consulting"],"sameAs":["https://www.linkedin.com/in/yeasin-ahammed","https://github.com/MrProbeM"]}
+  </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"Yeasin Ahammed","url":"https://yeasinahammed.com/"}
 </script>
@@ -3492,6 +3492,79 @@
         }, { threshold: 0.4 });
         counters.forEach(function (el) { cio.observe(el); });
       }
+
+      /* 7. WebMCP tools for in-browser AI agents (navigator.modelContext.registerTool) */
+      if (typeof navigator !== 'undefined' && navigator.modelContext && typeof navigator.modelContext.registerTool === 'function') {
+        try {
+          navigator.modelContext.registerTool({
+            name: 'get_yeasin_profile',
+            description: 'Get structured profile, real-economy impact metrics (Trucking, FinTech RMG & TallyKhata, Sookh E-Commerce), credentials, and contact info for Yeasin Ahammed, Product Manager in Dhaka, Bangladesh.',
+            inputSchema: { type: 'object', properties: {}, additionalProperties: false },
+            execute: async function () {
+              return {
+                name: 'Yeasin Ahammed',
+                role: 'Product Manager & Product Management Consultant',
+                location: 'Dhaka, Bangladesh (Remote Worldwide)',
+                email: 'pm@yeasinahammed.com',
+                linkedin: 'https://www.linkedin.com/in/yeasin-ahammed',
+                github: 'https://github.com/MrProbeM',
+                domains: [
+                  { sector: 'Trucking & Logistics', company: 'Truck Lagbe', scale: '500K+ truck owners & drivers', highlights: ['Bayna security deposit (+1.25% revenue, +5% trip success, bKash B2B)', '0-to-1 Marketplace Wallet & Bangla QR', 'Marketplace Credit processing time -33 to -48%', 'Rating system 76% adoption & +16% completion'] },
+                  { sector: 'FinTech Solutions', scope: 'RMG Financial Inclusion (30M+ workers) & TallyKhata (5M+ MSME dokans)', highlights: ['Bank-approved credit scoring cutting RMG loan processing time by 67%', '78% RMG installment demand / 40B BDT opportunity (+27% CSAT)', 'TallyPay / IDTP +70% adoption', 'TallyCredit -30% risk score & +27% UX satisfaction'] },
+                  { sector: 'E-Commerce Growth', company: 'Sookh (Honest Traders Ltd)', highlights: ['$3M revenue growth driven via e-commerce pricing model', 'Top Performer of the Year'] }
+                ],
+                mentoring: '500+ PM students mentored as Lead Instructor at Skill Jobs; Speaker at Product Peers BD',
+                credentials: ['CSPO', 'ACMP (IBA, University of Dhaka)', 'MPMIS (University of Dhaka)', 'BSc CSE (NDUB)']
+              };
+            }
+          });
+
+          navigator.modelContext.registerTool({
+            name: 'filter_impact_domain',
+            description: 'Filter the homepage Impact Dossier section by industry sector: all, truck, fintech, or ecommerce.',
+            inputSchema: {
+              type: 'object',
+              properties: {
+                domain: { type: 'string', enum: ['all', 'truck', 'fintech', 'ecommerce'], description: 'Industry domain to display' }
+              },
+              required: ['domain']
+            },
+            execute: async function (args) {
+              var domain = (args && args.domain) || 'all';
+              var btn = document.querySelector('[data-pillar="' + domain + '"]');
+              if (btn) {
+                btn.click();
+                var sec = document.getElementById('impact');
+                if (sec) sec.scrollIntoView({ behavior: 'smooth' });
+              }
+              return { status: 'filtered', domain: domain };
+            }
+          });
+
+          navigator.modelContext.registerTool({
+            name: 'get_consulting_services',
+            description: 'List Yeasin Ahammed product management consulting services, engagement formats, NDA policy, and booking URL.',
+            inputSchema: { type: 'object', properties: {}, additionalProperties: false },
+            execute: async function () {
+              return {
+                consultingUrl: 'https://yeasinahammed.com/consulting/',
+                contactUrl: 'https://yeasinahammed.com/contact/',
+                email: 'pm@yeasinahammed.com',
+                ndaFriendly: true,
+                remoteAvailable: true,
+                services: [
+                  'Product Audit & Strategy (1-2 week sprint)',
+                  '0-to-1 Product Build Support',
+                  'FinTech, Wallets & Credit Scoring Advisory',
+                  'Marketplace, Logistics & E-Commerce Growth',
+                  'PM Mentorship & Interview Prep'
+                ]
+              };
+            }
+          });
+        } catch (e) { /* ignore if already registered */ }
+      }
+
     })();
   </script>
 </body>
